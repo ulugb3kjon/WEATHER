@@ -1,0 +1,52 @@
+<svg width="460" height="202" viewBox="0 0 460 202" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+    </filter>
+    <filter id="medium" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+    </filter>
+    <filter id="light" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+    </filter>
+    <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#deeefa" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#c5dcf0" stop-opacity="0.3"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e8f3fc" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#b8d4ed" stop-opacity="0.2"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0f7fd" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#cce0f5" stop-opacity="0.25"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Back large base -->
+  <ellipse cx="230" cy="160" rx="210" ry="60" fill="url(#g1)" filter="url(#soft)" opacity="0.7"/>
+
+  <!-- Left big puff -->
+  <circle cx="95"  cy="130" r="72"  fill="url(#g2)" filter="url(#medium)" opacity="0.75"/>
+
+  <!-- Center tall puff -->
+  <circle cx="210" cy="95"  r="90"  fill="url(#g3)" filter="url(#medium)" opacity="0.8"/>
+
+  <!-- Right big puff -->
+  <circle cx="330" cy="115" r="78"  fill="url(#g2)" filter="url(#medium)" opacity="0.75"/>
+
+  <!-- Far right puff -->
+  <circle cx="415" cy="145" r="58"  fill="url(#g1)" filter="url(#soft)"   opacity="0.65"/>
+
+  <!-- Left small top puff -->
+  <circle cx="148" cy="95"  r="50"  fill="url(#g3)" filter="url(#light)"  opacity="0.7"/>
+
+  <!-- Center top puff -->
+  <circle cx="270" cy="78"  r="62"  fill="url(#g2)" filter="url(#medium)" opacity="0.65"/>
+
+  <!-- Small far left -->
+  <circle cx="48"  cy="155" r="42"  fill="url(#g1)" filter="url(#soft)"   opacity="0.55"/>
+
+  <!-- Bottom fill layer -->
+  <ellipse cx="230" cy="175" rx="190" ry="38" fill="url(#g3)" filter="url(#soft)" opacity="0.5"/>
+</svg>
